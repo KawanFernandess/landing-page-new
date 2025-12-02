@@ -4,10 +4,64 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+Wet+Paint&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles/main.scss">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
 </head>
 <body>
-    <h1>ola</h1>
+    <header class="hero">
+        <img src="./images/backgroundHero.jpg" class="backgroundHero">
+        <img class="nave-alienigena" src="./images/nave-alienigena.png">
+        <div class="container">
+            <p class="hero__text">
+                Eles estão vindo <br> <span id="contador">10d 23h 16m 32s</span>
+            </p>
+        </div>
+    </header>
+    <section class="events">
+        <div class="container container_events">
+            <h1 class="events__title">Cronograma de eventos</h1>
+            <div class="events__details">
+                <img class="events__details__images" src="./images/agroglifos1.png">
+                <div class="text">
+                    <h2 class="events__details__title">Fazer marcas geometricas em milharais (agroglifos)</h2>
+                    <p class="events__details__description">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae placeat repellendus sequi quia aspernatur, nulla veritatis voluptatibus, omnis obcaecati accusamus ipsam qui, hic iste delectus eveniet ex soluta. Pariatur, deserunt.
+                    </p>
+                </div>
+            </div>
+            <div class="events__details">
+                <img class="events__details__images" src="./images/alien-abduction.jpg">
+                <div class="text">
+                    <h2 class="events__details__title">Abduzir animais</h2>
+                    <p class="events__details__description">
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Explicabo maiores incidunt impedit reiciendis eius quisquam quis dolor error commodi eos numquam mollitia nostrum, dolore animi, ipsam perferendis excepturi provident at!
+                    </p>
+                </div>
+            </div>
+            <div class="events__details">
+                <img class="events__details__images" src="./images/piramide.jpg">
+                <div class="text">
+                    <h2 class="events__details__title">Construir mais algumas pirâmides</h2>
+                    <p class="events__details__description">
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Explicabo maiores incidunt impedit reiciendis eius quisquam quis dolor error commodi eos numquam mollitia nostrum, dolore animi, ipsam perferendis excepturi provident at!
+                    </p>
+                </div>
+            </div>
+            <div class="events__details">
+                <img class="events__details__images" src="./images/reptilianos.jpg">
+                <div class="text">
+                    <h2 class="events__details__title">Se infriltar no governo</h2>
+                    <p class="events__details__description">
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Explicabo maiores incidunt impedit reiciendis eius quisquam quis dolor error commodi eos numquam mollitia nostrum, dolore animi, ipsam perferendis excepturi provident at!
+                    </p>
+                </div>
+            </div>
+    </section>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
     <script src="scripts/main.js"></script>
 </body>
 </html>

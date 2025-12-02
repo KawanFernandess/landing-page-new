@@ -1,0 +1,98 @@
+.hero {
+    &__text {
+        color: rgb(255, 255, 255);
+        position: relative;
+        font-size: 64px;
+        font-family: Rubik Wet Paint;
+        font-weight: 100;
+        text-align: center;
+        margin-top: -50px;
+    }
+}
+
+#contador {
+    color: green;
+}
+
+.nave-alienigena {
+    position: relative;
+    max-width: 250px;
+    transform: rotate(30deg);
+    margin-left: 70%;
+    margin-top: 120px;
+    filter: brightness(70%);
+}
+
+.backgroundHero {
+    max-width: 100%;
+    filter: brightness(40%);
+    position: absolute;
+}
+
+@media (max-width: 1024px) {
+    .nave-alienigena {
+        margin-left: 65%;
+        margin-top: 50px;
+        max-width: 220px;
+    }
+
+    .hero {
+        &__text {
+        margin-top: 0;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .nave-alienigena {
+        margin-top: 50px;
+        max-width: 160px;
+        transform: rotate(20deg);
+    }
+
+    .hero {
+        &__text {
+        margin-top: 0;
+        }
+    }
+}
+
+@media (max-width: 425px) {
+    .nave-alienigena {
+        margin-left: 68%;
+        margin-top: 20px;
+        max-width: 100px;
+        filter: brightness(70%);
+    }
+
+    .hero {
+        &__text {
+        margin-top: 0;
+        font-size: 40px;
+        }
+    }
+}
+
+@media (max-width: 375px) {
+
+    .hero {
+        &__text {
+        margin-top: 0;
+        font-size: 35px;
+        }
+    }
+}
+
+@media (max-width: 320px) {
+    .nave-alienigena {
+        margin-top: 100x;
+        width: 90px;
+    }
+
+    .hero {
+        &__text {
+        margin-top: 10px;
+        font-size: 30px;
+        }
+    }
+}
